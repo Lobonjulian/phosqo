@@ -3,16 +3,10 @@ import { ProductCard } from "@/entities/product/ui/ProductCard";
 import { SectionHeader } from "@/shared/ui/SectionHeader";
 import style from "./ProductGallery.module.css";
 
-export function ProductGallery({
-  products,
-  title,
-}: {
-  products: readonly Product[];
-  title: string;
-}) {
+export function ProductGallery({ products }: { products: readonly Product[] }) {
   return (
     <section id="colecciones" className={style.gallery}>
-      <SectionHeader title={title} />
+      <SectionHeader title="Descubre La Colección Brillante" />
       <ul className={style.gallery__grid}>
         {products.map((product) => (
           <li key={product.id}>
