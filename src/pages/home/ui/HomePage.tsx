@@ -1,6 +1,7 @@
 import { products } from "@/entities/product/data/products";
 import { Marquee } from "@/shared/ui/Marquee";
 import { AboutShowcase } from "@/widgets/about/ui/AboutShowcase";
+import { FinalCta } from "@/widgets/final-cta/ui/FinalCta";
 import { HeroShowcase } from "@/widgets/hero-showcase/ui/HeroShowcase";
 import { ProductGallery } from "@/widgets/product-gallery/ui/ProductGallery";
 import { TestimonialWall } from "@/widgets/testimonial-wall/ui/TestimonialWall";
@@ -15,6 +16,7 @@ export function HomePage() {
       <ProductGallery products={products} />
       <Marquee items={textMarquee} />
       <TestimonialWall />
+      <FinalCta />
       <Marquee items={textMarquee} />
     </>
   );

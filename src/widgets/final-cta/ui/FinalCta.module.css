@@ -1,0 +1,15 @@
+.cta {
+  margin-block: var(--space-xl);
+  padding: var(--space-sm);
+  .cta__container {
+    padding: var(--space-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+    text-align: center;
+    background-color: var(--color-surface-light);
+    color: var(--color-text-inverse);
+    border-radius: var(--radius-full);
+  }
+}
