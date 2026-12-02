@@ -32,7 +32,7 @@ export function AboutShowcase() {
         </div>
         <img
           className={style.about__image}
-          src="/Línea_de_cosméticos_PHOSQO.png"
+          src="/images/about/paletaColores.avif"
           alt="Linea de cosméticos phosqo"
           loading="lazy"
         />
