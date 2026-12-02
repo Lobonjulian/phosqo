@@ -24,11 +24,19 @@ const VARIANTS = {
   icon: "btn--icon",
 } as const;
 
-export function Button({ label, variant = "primary", type = "button", ...props }: Props) {
-  const clases = `${style.btn} ${style[VARIANTS[variant]]}`;
+export function Button({
+  label,
+  variant = "primary",
+  type = "button",
+  className,
+  ...props
+}: Props) {
+
+  const clases = [style.btn, style[VARIANTS[variant]], className].filter(Boolean).join(" ");
 
   if (props.href !== undefined) {
     const { href, ...linkProps } = props;
+    
     return (
       <a className={clases} href={href} {...linkProps}>
         {label}
