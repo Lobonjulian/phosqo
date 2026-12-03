@@ -1,8 +1,8 @@
-import { Button } from "@/shared/ui/Button";
+import { Button } from "@/shared/ui/Button/Button";
 import { useEffect, useRef, useState } from "react";
+import { NAV_ITEMS } from "../data/navigation";
 import style from "./Header.module.css";
 import { HeaderMobile } from "./HeaderMobile";
-import { NAV_ITEMS } from "../data/navigation";
 
 export function Header() {
   const [searchOpen, setSearchOpen] = useState(false);

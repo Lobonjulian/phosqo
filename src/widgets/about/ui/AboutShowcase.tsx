@@ -1,5 +1,5 @@
 import { aboutStats } from "@/entities/about/data/aboutStat";
-import { Button } from "@/shared/ui/Button";
+import { Button } from "@/shared/ui/Button/Button";
 import { SectionHeader } from "@/shared/ui/SectionHeader";
 import style from "./AboutShowcase.module.css";
 
