@@ -1,4 +1,4 @@
-import { Button } from "@/shared/ui/Button";
+import { Button } from "@/shared/ui/Button/Button";
 import { useState } from "react";
 import style from "./Footer.module.css";
 
@@ -12,16 +12,19 @@ export function NewsletterForm() {
   }
 
   return (
-    <form className={style.form} onSubmit={handleSubmit}>
-      <h4>GLOW CLUB NEWSLETTER</h4>
+    <form className={style.form} onSubmit={handleSubmit} aria-labelledby="newsletter-title">
+      <h4 className={style.form__title} id="newsletter-title">
+        Glow Club Newsletter
+      </h4>
       <p>
         Suscríbete para recibir lanzamientos exclusivos, novedades fluorescentes y beneficios en tu
         primer pedido.
       </p>
-      <label className={style.sr__only} htmlFor="newsletter-email">
-        GLOW CLUB NEWSLETTER
-      </label>
+
       <div className={style.form__row}>
+        <label className={style.sr__only} htmlFor="newsletter-email">
+          Email
+        </label>
         <input
           id="newsletter-email"
           className={style.form__input}

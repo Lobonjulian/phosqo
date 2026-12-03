@@ -97,6 +97,13 @@
 }
 
 .form {
+  max-width: 320px;
+  width: 100%;
+  .form__title {
+    font-size: var(--text-base);
+    margin-bottom: var(--space-sm);
+    text-transform: uppercase;
+  }
   .sr__only {
     position: absolute;
     width: 1px;
@@ -109,17 +116,17 @@
     border: 0;
   }
   .form__row {
+    margin-top: var(--space-sm);
     display: flex;
+    flex-direction: column;
     gap: var(--space-sm);
   }
 
   .form__input {
-    flex: 1;
     padding: var(--space-xs) var(--space-sm);
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--color-border);
-    background-color: var(--color-surface-light);
-    color: var(--color-text-inverse);
+    background-color: var(--color-border);
+    border-radius: var(--radius-full);
+    border: none;
     font-size: var(--text-sm);
 
     &:focus {
