@@ -126,13 +126,14 @@
     padding: var(--space-xs) var(--space-sm);
     background-color: var(--color-border);
     border-radius: var(--radius-full);
-    border: none;
+    border: 1px solid transparent;
     font-size: var(--text-sm);
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
 
     &:focus {
-      outline: none;
       border-color: var(--color-accent);
-      box-shadow: 0 0 0 2px var(--color-accent-secondary);
     }
   }
 }
