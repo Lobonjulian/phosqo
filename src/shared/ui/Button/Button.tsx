@@ -31,12 +31,11 @@ export function Button({
   className,
   ...props
 }: Props) {
-
   const clases = [style.btn, style[VARIANTS[variant]], className].filter(Boolean).join(" ");
 
   if (props.href !== undefined) {
     const { href, ...linkProps } = props;
-    
+
     return (
       <a className={clases} href={href} {...linkProps}>
         {label}

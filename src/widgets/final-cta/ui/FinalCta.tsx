@@ -1,4 +1,4 @@
-import { Button } from "@/shared/ui/Button";
+import { Button } from "@/shared/ui/Button/Button";
 import { SectionHeader } from "@/shared/ui/SectionHeader";
 import style from "./FinalCta.module.css";
 
