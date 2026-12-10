@@ -48,18 +48,18 @@
 
 ## 4. Requisitos funcionales
 
-| ID    | Requisito                                                                               | Prioridad | Estado v0.1  |
-| ----- | --------------------------------------------------------------------------------------- | --------- | ------------ |
-| RF-01 | El header debe mostrar logo, nav con anclas funcionales, buscador expandible y registro | Alta      | ⏳ Pendiente |
-| RF-02 | El hero debe rotar su imagen principal automáticamente cada 20 segundos                 | Media     | ⏳ Pendiente |
-| RF-03 | Los CTAs del hero deben navegar a `#about` y `#colecciones`                             | Alta      | ⏳ Pendiente |
-| RF-04 | About debe mostrar título, descripción, 3 estadísticas, botón e imagen desde datos      | Media     | ⏳ Pendiente |
-| RF-05 | Descubre debe renderizar 4 ProductCards desde datos (imagen, nombre, precio, botón)     | Alta      | ⏳ Pendiente |
-| RF-06 | Marquee debe ser reutilizable y renderizarse en 2 ubicaciones desde un array de items   | Media     | ⏳ Pendiente |
-| RF-07 | Donde la Belleza debe mostrar 4 FeatureCards (icono, título, texto) e imagen central    | Media     | ⏳ Pendiente |
-| RF-08 | Testimonios debe renderizar 3 TestimonialCards (rating, cita, autor, rol) desde datos   | Media     | ⏳ Pendiente |
-| RF-09 | El CTA final debe mostrar título, descripción y botón de acción                         | Baja      | ⏳ Pendiente |
-| RF-10 | El footer debe ser multicolumna con newsletter, redes sociales y copyright              | Alta      | ⏳ Pendiente |
+| ID    | Requisito                                                                               | Prioridad |
+| ----- | --------------------------------------------------------------------------------------- | --------- |
+| RF-01 | El header debe mostrar logo, nav con anclas funcionales, buscador expandible y registro | Alta      |
+| RF-02 | El hero debe rotar su imagen principal automáticamente cada 20 segundos                 | Media     |
+| RF-03 | Los CTAs del hero deben navegar a `#about` y `#colecciones`                             | Alta      |
+| RF-04 | About debe mostrar título, descripción, 3 estadísticas, botón e imagen desde datos      | Media     |
+| RF-05 | Descubre debe renderizar 4 ProductCards desde datos (imagen, nombre, precio, botón)     | Alta      |
+| RF-06 | Marquee debe ser reutilizable y renderizarse en 2 ubicaciones desde un array de items   | Media     |
+| RF-07 | Donde la Belleza debe mostrar 4 FeatureCards (icono, título, texto) e imagen central    | Media     |
+| RF-08 | Testimonios debe renderizar 3 TestimonialCards (rating, cita, autor, rol) desde datos   | Media     |
+| RF-09 | El CTA final debe mostrar título, descripción y botón de acción                         | Baja      |
+| RF-10 | El footer debe ser multicolumna con newsletter, redes sociales y copyright              | Alta      |
 
 ## 5. Requisitos no funcionales
 
@@ -80,6 +80,10 @@
 > ![Vite](https://img.shields.io/badge/Vite-Bundler-646CFF?style=flat&logo=vite)
 > ![PNPM](https://img.shields.io/badge/PNPM-Package%20Manager-F69220?style=flat&logo=pnpm)
 > ![CSS3](https://img.shields.io/badge/CSS3-BEM%20%2B%20Tokens-1572B6?style=flat&logo=css3)
+> ![CI](https://github.com/Lobonjulian/phosqo/actions/workflows/ci.yml/badge.svg)
+> ![Netlify](https://img.shields.io/badge/deploy-Netlify-00C7B7)
+
+**Demo en vivo:** <https://phosqo.netlify.app/>
 
 ## Licencia
 
@@ -87,5 +91,5 @@ MIT
 
 ## 👨‍💻 Autor
 
-Julián Lobón - Desarrollador Frontend
+[@Lobonjulian](https://github.com/Lobonjulian) - Desarrollador Frontend
 "No solo aprendí a codificar. Aprendí a pensar como arquitecto."
