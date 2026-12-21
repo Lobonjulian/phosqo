@@ -1,19 +1,19 @@
 export const NAV_ITEMS = [
   { href: "/", label: "Inicio" },
   {
-    href: "#producto",
+    href: "/product",
     label: "Productos",
   },
   {
-    href: "#colecciones",
+    href: "/collections",
     label: "Colecciones",
   },
   {
-    href: "#como",
+    href: "/howItWorks",
     label: "Como funciona",
   },
   {
-    href: "#testimonios",
+    href: "/testimonial",
     label: "Testimonios",
   },
 ] as const;

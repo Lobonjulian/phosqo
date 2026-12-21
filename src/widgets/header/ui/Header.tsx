@@ -1,8 +1,11 @@
 import { Button } from "@/shared/ui/Button/Button";
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router";
 import { NAV_ITEMS } from "../data/navigation";
-import style from "./Header.module.css";
 import { HeaderMobile } from "./HeaderMobile";
+import { MdSearch } from "react-icons/md";
+
+import style from "./Header.module.css";
 
 export function Header() {
   const [searchOpen, setSearchOpen] = useState(false);
@@ -16,9 +19,9 @@ export function Header() {
     <header className={style.header}>
       <div className={style.header__container}>
         <div className={style.header__logo}>
-          <a href="/">
+          <Link to="/">
             <img src="/phosqo.svg" alt="Phosqo" width={65} height={65} />
-          </a>
+          </Link>
         </div>
 
         <HeaderMobile />
@@ -27,7 +30,7 @@ export function Header() {
           <ul className={style.header__nav}>
             {NAV_ITEMS.map((item) => (
               <li key={item.href}>
-                <a href={item.href}>{item.label}</a>
+                <Link to={item.href}>{item.label}</Link>
               </li>
             ))}
           </ul>
@@ -35,7 +38,7 @@ export function Header() {
 
         <div className={style.header__action}>
           <Button
-            label="🔍"
+            label={<MdSearch />}
             aria-expanded={searchOpen}
             aria-controls="buscador"
             aria-label={searchOpen ? "Cerrar buscador" : "Abrir buscador"}

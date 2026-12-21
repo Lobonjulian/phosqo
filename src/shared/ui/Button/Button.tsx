@@ -1,7 +1,8 @@
+import type { ReactNode } from "react";
 import style from "./Button.module.css";
 
 type BaseProps = {
-  label: string;
+  label: ReactNode;
   variant?: "primary" | "outline" | "icon";
   type?: "button" | "submit" | "reset";
 };

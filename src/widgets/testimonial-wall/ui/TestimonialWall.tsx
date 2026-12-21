@@ -2,6 +2,7 @@ import { testimonials } from "@/entities/testimonial/data/testimonial";
 import { getInitials } from "@/shared/lib/getInitials";
 import { SectionHeader } from "@/shared/ui/SectionHeader";
 import style from "./TestimonialWall.module.css";
+import { MdOutlineStarRate } from "react-icons/md";
 
 const TOTAL_STARS = 5 as const;
 
@@ -11,7 +12,7 @@ function StarRating({ value }: { value: number }) {
     <div className={style.stars} aria-label={`${value} de ${TOTAL_STARS} estrellas`}>
       {stars.map((filled, i) => (
         <span key={i} className={filled ? style.starFull : style.starEmpty} aria-hidden="true">
-          ★
+          <MdOutlineStarRate />
         </span>
       ))}
     </div>

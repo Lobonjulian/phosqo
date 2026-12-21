@@ -1,5 +1,6 @@
 import { Button } from "@/shared/ui/Button/Button";
 import { useState } from "react";
+
 import style from "./Footer.module.css";
 
 export function NewsletterForm() {

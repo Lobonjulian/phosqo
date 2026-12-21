@@ -6,7 +6,7 @@ import style from "./ProductGallery.module.css";
 export function ProductGallery({ products }: { products: readonly Product[] }) {
   return (
     <section id="colecciones" className={style.gallery}>
-      <SectionHeader title="Descubre La Colección Brillante" />
+      <SectionHeader title="Descubre" highlight="La Colección Brillante" />
       <ul className={style.gallery__grid}>
         {products.map((product) => (
           <li key={product.id}>
