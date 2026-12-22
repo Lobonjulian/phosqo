@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-sitemap: https://www.phosqo.com/sitemap.xml
+Sitemap: https://phosqo.netlify.app/sitemap.xml
