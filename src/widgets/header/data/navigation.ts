@@ -9,7 +9,7 @@ export const NAV_ITEMS = [
     label: "Colecciones",
   },
   {
-    href: "/howItWorks",
+    href: "/how-it-works",
     label: "Como funciona",
   },
   {

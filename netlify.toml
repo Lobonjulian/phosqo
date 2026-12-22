@@ -3,6 +3,33 @@ command = "pnpm build"
 publish = "dist"
 
 [[redirects]]
-from = "/*"
+from = "/howItWorks"
+to = "/how-it-works"
+status = 301
+
+# Rutas válidas de React Router
+[[redirects]]
+from = "/product"
 to = "/index.html"
 status = 200
+
+[[redirects]]
+from = "/how-it-works"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/collections"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/testimonial"
+to = "/index.html"
+status = 200
+
+# Rutas desconocidas
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 404
